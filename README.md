@@ -29,17 +29,6 @@ LiDAR-based parking on the **Hiwonder MentorPi M1 Mecanum robot**, learned from 
 
 The policy receives a 200-dimensional LiDAR vector and predicts body-frame velocity commands `[vx, vy, wz]`. It is a continuous-command mobile robot policy, not a joint-position arm policy. The ROS controller converts Twist commands to the base's wheel actuation.
 
-```mermaid
-flowchart TD
-    A[Joystick demonstrations on real M1] --> B[ROS bags and acceptance manifest]
-    B --> C[LiDAR encoding and command alignment at 10 Hz]
-    C --> D[Whole-episode train / validation / test split]
-    D --> E[LeRobot ACT training]
-    E --> F[Checkpoint selection on validation]
-    F --> G[CPU inference on Pi with ROS command guard]
-    G --> H[Real KIT trials and evidence]
-```
-
 | Case | Starting condition | Demonstration |
 |---|---|---|
 | `forward_right`, `forward_left` | Robot has not yet reached the bay | Drive forward to align, move sideways into bay, stop |
