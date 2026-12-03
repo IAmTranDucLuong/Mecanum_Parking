@@ -116,7 +116,7 @@ Stop ACT before teleoperation. Do not run two joystick-control nodes. Find the e
 export MACHINE_TYPE=MentorPi_Mecanum
 ros2 run peripherals joystick_control --ros-args \
   -r __node:=joystick_control \
-  -p max_linear:=0.10 \
+  -p max_linear:=0.20 \
   -p max_angular:=0.30 \
   -p disable_servo_control:=true
 ```
