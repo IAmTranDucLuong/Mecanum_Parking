@@ -79,7 +79,9 @@ Clone this repository, then open its root in VS Code:
 ```powershell
 git clone https://github.com/IAmTranDucLuong/Mecanum_Parking.git
 cd Mecanum_Parking
-``` Reuse the existing `lerobot` environment if it works; do not activate `.venv-sim` at the same time.
+```
+
+Reuse the existing `lerobot` environment if it works; do not activate `.venv-sim` at the same time.
 
 ```powershell
 conda create -n lerobot python=3.10 -y
