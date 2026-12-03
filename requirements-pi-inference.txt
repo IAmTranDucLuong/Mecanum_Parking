@@ -1,0 +1,6 @@
+# Reference environment already used on aarch64 Python 3.10.
+# This is a version record, not a complete offline wheelhouse.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.2.6
+lerobot==0.4.3

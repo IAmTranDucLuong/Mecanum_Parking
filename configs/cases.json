@@ -1,0 +1,13 @@
+{
+  "scope": "normal_bay_parking",
+  "cases": ["forward_right", "reverse_right", "lateral_right", "forward_left", "reverse_left", "lateral_left"],
+  "target_accepted_episodes_per_case": 20,
+  "collection_order": "right_then_left",
+  "fps": 10,
+  "bins": 100,
+  "clip_m": 3.0,
+  "teleop_max_linear_m_s": 0.10,
+  "teleop_max_angular_rad_s": 0.30,
+  "success": "Entire footprint inside the bay, no contact, stopped for at least three seconds",
+  "geometry": "Measure the bay, box depth, rear clearance and starting poses for each setup; do not infer depth from wall thickness"
+}

@@ -1,0 +1,4 @@
+# Python 3.10. Install the appropriate torch wheels before this file.
+lerobot==0.4.3
+numpy==2.2.6
+rosbags>=0.10,<0.12

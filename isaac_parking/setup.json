@@ -1,0 +1,71 @@
+{
+  "description": "ILLUSTRATIVE layout, NOT a reconstruction of the measured training setup. Edit before judging policy.",
+  "robot_usd": "assets/mentorpi_m1/mentorpi_m1.usd",
+  "robot_prim_in_usd": "/World/mentorpi_m1_parking",
+  "visual_z": 0.0,
+  "body_length": 0.25,
+  "body_width": 0.18,
+  "start": [
+    -0.3,
+    0.5,
+    0.0
+  ],
+  "goal": [
+    -0.175,
+    0.175,
+    -0.125,
+    0.125
+  ],
+  "goal_yaw": 0.0,
+  "goal_yaw_tolerance_deg": 10.0,
+  "obstacles": [
+    [
+      -0.5,
+      -0.175,
+      -0.125,
+      0.125
+    ],
+    [
+      0.175,
+      0.5,
+      -0.125,
+      0.125
+    ],
+    [
+      -0.5,
+      0.5,
+      -0.155,
+      -0.125
+    ]
+  ],
+  "room": [
+    -1.5,
+    1.5,
+    -1.0,
+    1.2
+  ],
+  "obstacle_height": 0.35,
+  "dt": 0.1,
+  "max_trial_seconds": 45.0,
+  "max_linear_speed": 0.1,
+  "max_angular_speed": 0.3,
+  "hold_seconds": 3.0,
+  "stop_linear_threshold": 0.01,
+  "stop_angular_threshold": 0.03,
+  "lidar_offset": [
+    -0.012242,
+    -8.533e-05,
+    0.0
+  ],
+  "lidar_height": 0.162501,
+  "scan_beams": 400,
+  "scan_angle_min": 0.0,
+  "scan_angle_increment": 0.015707962214946747,
+  "range_min": 0.1,
+  "range_max": 10.0,
+  "bins": 100,
+  "clip_m": 3.0,
+  "server_url": "http://127.0.0.1:8765",
+  "request_timeout_seconds": 3.0,
+  "use_room_boundary": false
+}
